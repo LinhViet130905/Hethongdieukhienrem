@@ -1,0 +1,22 @@
+# Bỏ qua các file biên dịch của Arduino IDE / ESP8266
+build/
+*.hex
+*.elf
+*.bin
+*.uf2
+*.o
+*.a
+
+# Bỏ qua các file rác/backup của KiCad (nếu bạn up cả thư mục vẽ mạch lên)
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-cache.lib
+_autosave-*
+*.tmp
+fp-info-cache
+
+# Bỏ qua file hệ điều hành sinh ra
+.DS_Store
+Thumbs.db
